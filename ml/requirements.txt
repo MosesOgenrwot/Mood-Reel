@@ -1,0 +1,8 @@
+fastapi==0.115.0
+uvicorn==0.30.6
+vaderSentiment==3.3.2
+requests==2.32.3
+beautifulsoup4==4.12.3
+lxml==5.3.0
+# optional face emotion: deepface, opencv-python-headless, numpy
+python-multipart==0.0.12
